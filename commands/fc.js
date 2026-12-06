@@ -23,11 +23,11 @@ exports.run = async (client, message, args) => {
 
 exports.conf = {
   enabled: true,
-  aliases: ["dadtribes"],
+  aliases: ["fcctf"],
 };
 
 exports.help = {
-  name: "dad",
-  description: "Shows detailed server stats for the DAD TRIBES server",
-  usage: "dad",
+  name: "fc",
+  description: "Shows detailed server stats for the Fission Core CTF server",
+  usage: "fc",
 };

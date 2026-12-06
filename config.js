@@ -20,17 +20,17 @@ const config = {
   t2ServerList: [
     {
       command: "cut",
-      ip: "64.177.124.10:28003",
+      ip: "66.42.125.223:28003",
       monitor: true,
     },
     {
       command: "lgc",
-      ip: "64.177.124.10:28000",
+      ip: "66.42.125.223:28000",
       monitor: true,
     },
     {
-      command: "dad",
-      ip: "66.42.121.64:28005",
+      command: "fc",
+      ip: "66.42.121.64:28001",
       monitor: true,
     },
     {
@@ -40,7 +40,7 @@ const config = {
     },
     {
       command: "tr2",
-      ip: "64.177.124.10:28005",
+      ip: "66.42.125.223:28005",
       monitor: false,
     }
   ],
